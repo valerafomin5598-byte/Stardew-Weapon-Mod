@@ -1,0 +1,28 @@
+{
+  "Name": "NullBlade",
+  "DisplayName": "Null Blade",
+  "DisplayNameLocalization": {
+    "en": "Null Blade",
+    "ru": "Клинок Разрыва"
+  },
+  "Description": "A broad, reinforced blade with a split central groove.",
+  "DescriptionLocalization": {
+    "en": "A broad, reinforced blade with a split central groove.",
+    "ru": "Широкий усиленный клинок с раздвоенным центральным желобом."
+  },
+  "Type": "sword",
+  "MinimumDamage": 46,
+  "MaximumDamage": 60,
+  "Knockback": 1.5,
+  "Speed": -1,
+  "Accuracy": 1,
+  "Defense": 3,
+  "CritChance": 0.05,
+  "CritMultiplier": 3.2,
+  "CanSell": false,
+  "CanPurchase": false,
+  "AttackOriginX": 4,
+  "AttackOriginY": 30,
+  "AttackRotationOffset": 0.0,
+  "AttackRangeExtension": 16
+}

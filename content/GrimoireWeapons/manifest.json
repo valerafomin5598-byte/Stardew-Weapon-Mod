@@ -1,0 +1,17 @@
+{
+  "Name": "Grimoire Weapons",
+  "Author": "Valera",
+  "Version": "0.1.0-alpha",
+  "Description": "Three original Stardew-style blades for Grimoire Weapon Mod.",
+  "UniqueID": "Valera.GrimoireWeapons",
+  "MinimumApiVersion": "4.0.0",
+  "ContentPackFor": {
+    "UniqueID": "MGLXI.WeaponRenderer"
+  },
+  "Dependencies": [
+    {
+      "UniqueID": "Valera.GrimoireWeaponMod",
+      "IsRequired": true
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "Name": "Grimoire Weapon Mod",
+  "Author": "Valera",
+  "Version": "0.1.0-alpha",
+  "Description": "A touch-friendly grimoire that summons one of three custom swords.",
+  "UniqueID": "Valera.GrimoireWeaponMod",
+  "EntryDll": "GrimoireWeaponMod.dll",
+  "MinimumApiVersion": "4.0.0",
+  "Dependencies": [
+    {
+      "UniqueID": "Pathoschild.ContentPatcher",
+      "IsRequired": true
+    },
+    {
+      "UniqueID": "MGLXI.WeaponRenderer",
+      "IsRequired": true
+    }
+  ]
+}

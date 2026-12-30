@@ -1,0 +1,28 @@
+{
+  "Name": "LimitBlade",
+  "DisplayName": "Limit Blade",
+  "DisplayNameLocalization": {
+    "en": "Limit Blade",
+    "ru": "Клинок Предела"
+  },
+  "Description": "A massive, slow blade built for heavy strikes.",
+  "DescriptionLocalization": {
+    "en": "A massive, slow blade built for heavy strikes.",
+    "ru": "Тяжёлый широкий клинок для медленных, мощных ударов."
+  },
+  "Type": "club",
+  "MinimumDamage": 52,
+  "MaximumDamage": 68,
+  "Knockback": 1.8,
+  "Speed": -4,
+  "Accuracy": 1,
+  "Defense": 2,
+  "CritChance": 0.04,
+  "CritMultiplier": 3.0,
+  "CanSell": false,
+  "CanPurchase": false,
+  "AttackOriginX": 4,
+  "AttackOriginY": 30,
+  "AttackRotationOffset": 0.0,
+  "AttackRangeExtension": 18
+}

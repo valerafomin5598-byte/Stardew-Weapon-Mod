@@ -1,0 +1,16 @@
+{
+  "Name": "Grimoire Item",
+  "Author": "Valera",
+  "Version": "0.1.0-alpha",
+  "Description": "Adds the Grimoire item used by Grimoire Weapon Mod.",
+  "UniqueID": "Valera.GrimoireItems",
+  "ContentPackFor": {
+    "UniqueID": "Pathoschild.ContentPatcher"
+  },
+  "Dependencies": [
+    {
+      "UniqueID": "Valera.GrimoireWeaponMod",
+      "IsRequired": true
+    }
+  ]
+}

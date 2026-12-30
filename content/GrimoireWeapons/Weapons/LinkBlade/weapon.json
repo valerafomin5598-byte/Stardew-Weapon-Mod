@@ -1,0 +1,28 @@
+{
+  "Name": "LinkBlade",
+  "DisplayName": "Link Blade",
+  "DisplayNameLocalization": {
+    "en": "Link Blade",
+    "ru": "Клинок Связи"
+  },
+  "Description": "A balanced sword with a clover-inlaid guard.",
+  "DescriptionLocalization": {
+    "en": "A balanced sword with a clover-inlaid guard.",
+    "ru": "Сбалансированный меч с гардой в форме клевера."
+  },
+  "Type": "sword",
+  "MinimumDamage": 40,
+  "MaximumDamage": 54,
+  "Knockback": 1.2,
+  "Speed": 1,
+  "Accuracy": 2,
+  "Defense": 1,
+  "CritChance": 0.08,
+  "CritMultiplier": 3.0,
+  "CanSell": false,
+  "CanPurchase": false,
+  "AttackOriginX": 4,
+  "AttackOriginY": 30,
+  "AttackRotationOffset": 0.0,
+  "AttackRangeExtension": 14
+}

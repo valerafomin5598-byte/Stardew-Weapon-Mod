@@ -1,36 +1,47 @@
 # Grimoire Weapon Mod
 
-A Stardew Valley 1.6 Android-first weapon mod for SMAPI Android.
+A Stardew Valley 1.6 Android-first mod project: one grimoire summons one of three original swords, with only one summoned blade active at a time.
 
-## Current design
+## Current milestone
 
-- One grimoire is the player's weapon-selection hub.
-- The grimoire summons exactly one of three swords at a time.
-- Summoning another sword returns/replaces the previously summoned sword; the system must prevent duplicate copies.
-- Art direction: Stardew Valley pixel art, with a dark grimoire and clover motif.
-- Magical abilities are intentionally out of scope for the first playable version.
+**0.1.0-alpha — content and sprite prototype**
 
-## Target environment
+- Original 16x16 grimoire icon.
+- Three original 16x16 weapon icons.
+- Three original 32x32 Weapon Renderer attack sprites.
+- Content Patcher item pack for the grimoire.
+- Weapon Renderer content pack for the three swords.
+- First C# summon-controller scaffold with a three-choice menu and guarded item replacement; not yet compiled or Android-tested.
 
-- Stardew Valley 1.6
-- SMAPI for Android (the user's installed Android fork)
-- Android touch-first interaction; no keyboard-only requirement.
+## Locked design
 
-## Development priorities
+- One grimoire is the weapon hub.
+- It opens a touch-friendly choice of three swords.
+- Selecting a new sword replaces the previously summoned sword.
+- Stardew Valley pixel-art style.
+- Magical abilities are deferred until the core summon loop works.
+- Target: Stardew Valley 1.6 on SMAPI Android.
 
-1. Confirm the exact game and SMAPI runtime assemblies used by the target installation.
-2. Implement and test the grimoire-to-sword selection loop.
-3. Add three distinct sword definitions and balanced stats.
-4. Add pixel-art assets matching the game's scale.
-5. Test save safety, item duplication prevention, and Android touch usability.
+## Target dependencies
+
+- SMAPI for Android 4.5.2.6 (version observed in the supplied archive; verify the phone's current SMAPI log before release).
+- Content Patcher 2.9.1 for the grimoire item.
+- Weapon Renderer 1.2.0 for the three custom weapons and larger attack sprites.
+
+No SpaceCore, Json Assets, Shop Tile Framework, Advanced Melee Framework, Archery, or Generic Mod Config Menu dependency is planned for the first playable version.
 
 ## Repository layout
 
-- `docs/DESIGN.md` — gameplay and technical design.
-- `src/` — SMAPI C# source (to be added after API/runtime validation).
-- `assets/` — original pixel-art assets.
-- `release/` — packaged builds (not committed until tested).
+- `docs/DESIGN.md` — locked gameplay and implementation design.
+- `docs/REFERENCE_AUDIT.md` — audit of the supplied reference mods and their sprite formats.
+- `docs/sprite-preview.png` — original prototype sprites.
+- `content/GrimoireItems/` — Content Patcher grimoire item pack.
+- `content/GrimoireWeapons/` — Weapon Renderer sword content pack.
+- `src/GrimoireWeaponMod/` — first C# summon-controller scaffold (not yet compiled or Android-tested).
+- `tools/validate_assets.py` — free local/CI validation of JSON and sprite dimensions.
 
-## Safety
+## Important
 
-Test on a copied save first. Never replace the user's entire `Mods` folder; install this mod in its own folder.
+The All The Weapons and Nightmare's Additional Weaponry archives were inspected as references only. Their assets have restrictive permissions; no sprites, sounds, code, or other assets from those mods are copied into this project.
+
+The current files are an early development build, not a finished mod. The C# controller scaffold and content packs still need compilation, Android loading checks, weapon ID validation, save-safety tests, and touch-control testing. Do not install this development branch over a working Mods folder or test it on the only copy of a save.
