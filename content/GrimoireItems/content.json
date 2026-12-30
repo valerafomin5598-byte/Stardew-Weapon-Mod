@@ -7,12 +7,13 @@
       "Entries": {
         "{{ModId}}_Grimoire": {
           "Name": "{{ModId}}_Grimoire",
-          "DisplayName": "Grimoire",
-          "Description": "A sealed book that holds three blades. Tap to choose one sword.",
+          "DisplayName": "{{i18n:grimoire.name}}",
+          "Description": "{{i18n:grimoire.description}}",
           "Type": "Basic",
           "Category": -99,
           "Price": 0,
           "Edibility": -300,
+          "MaxStackSize": 1,
           "Texture": "{{InternalAssetKey: assets/grimoire.png}}",
           "SpriteIndex": 0
         }
