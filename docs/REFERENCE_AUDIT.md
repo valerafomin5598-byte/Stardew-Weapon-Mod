@@ -9,21 +9,21 @@ Inspected the user's `Папка 23.7z` archive directly. It contains SMAPI Andr
 - Framework manifest ID: `MGLXI.WeaponRenderer`.
 - The framework is a renderer and data loader; it does not add a weapon by itself.
 - A content pack has a `manifest.json` with `ContentPackFor.UniqueID = MGLXI.WeaponRenderer`, then `Weapons/<WeaponFolder>/weapon.json`, `weapon_icon.png` (16x16), and `weapon_attack.png` (any supported size).
-- `weapon.json` defines weapon identity, type (`sword`, `dagger`, `club`), combat stats, shop flags, attack pivot and hitbox extension. The README bundled in the 1.2.0 archive still labels itself 1.1.0, so the archive manifest and 1.2.0 changelog are the version authority.
-- Version 1.2.0 changelog adds `BackOffsets` and `wr_reload_packs`; neither is required for the first playable milestone.
+- `weapon.json` defines weapon identity, type (`sword`, `dagger`, `club`), combat stats, shop flags, attack pivot and hitbox extension. The README bundled in the 1.2.0 archive still labels itself 1.1.0, so the archive manifest and 1.2.0 DLL are the version authority.
+- The 1.2.0 DLL contains support for per-weapon `BackOffsets` and the `wr_reload` console command; neither is required for the first playable milestone. The bundled README is stale relative to the 1.2.0 manifest, so use the installed DLL and example packs as the source of truth.
 - Observed content-pack IDs use the pattern `<content-pack UniqueID>_<weapon Name>`, e.g. `MGLX.AllTheSwords_DragonSlayer`. Our planned IDs use `Valera.GrimoireWeapons_<WeaponName>`.
 
 ### All The Weapons 2.1.1
 
 - The archive contains separate packs for Weapon Renderer weapons, Content Patcher animations, Advanced Melee Framework special attacks, Archery, and a mechanics DLL.
 - The `[WR] All The Weapons` pack itself depends only on Weapon Renderer. The animation pack requires SpaceCore; the special-attacks pack requires Advanced Melee Framework; the archery pack requires Archery.
-- Its weapon examples commonly use 16x16 inventory icons and 21–32px attack sprites. The largest sword sprites inspected for this audit were 32x32. The pack demonstrates that weapon data, animation overlays and special mechanics are separate layers.
+- The archive has 56 weapon definitions that parse as strict JSON plus one definition with malformed control characters. All 56 inspected inventory icons are 16x16. Attack sprites vary from small 16px images to 32x32 and occasional larger/non-square images; 32x32 is a practical first target for our assets. The pack demonstrates that weapon data, animation overlays and special mechanics are separate layers.
 - The author's permissions explicitly prohibit reuse of its assets without permission and require permission for AI modification. Its sprites and sounds are reference-only; none are copied into this project.
 
 ### Nightmare's Additional Weaponry 1.0.0
 
 - This is a Json Assets conversion, not a Weapon Renderer pack. Its manifest targets `spacechase0.JsonAssets`.
-- It contains 64 weapons with simple `weapon.json` plus `weapon.png` (16x16) pairs and a Shop Tile Framework shop setup.
+- It contains 64 `weapon.png` images, all 16x16, with simple weapon definitions and a Shop Tile Framework shop setup. Many JSON files use trailing commas, so a strict JSON parser cannot read them without normalization; this is another reason not to reuse this old Json Assets pack as our implementation base.
 - Its stated requirements are Shop Tile Framework and Json Assets. Those frameworks are not included in the supplied archive.
 - Its asset permissions also prohibit reuse without permission. Its sprites are reference-only; none are copied into this project.
 
